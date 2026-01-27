@@ -106,7 +106,7 @@ catalog:
   dependency-cruiser: 17.3.5
   embla-carousel-react: 8.6.0
   eslint: 9.39.2
-  eslint-config-next: 16.1.1
+  eslint-config-next: 16.1.5
   eslint-config-prettier: 10.1.8
   eslint-plugin-boundaries: 5.3.1
   eslint-plugin-functional: 9.0.2
@@ -142,7 +142,7 @@ catalog:
   msw: 2.12.7
   msw-storybook-addon: 2.0.6
   neverthrow: 8.2.0
-  next: 16.1.1
+  next: 16.1.5
   next-intl: 4.6.1
   next-safe-action: 8.0.11
   npm-run-all2: 8.0.4
